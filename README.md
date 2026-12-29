@@ -12,8 +12,6 @@ Project page and code repository for **CPTCoder: A Reliable LLM System for Medic
 
 Access requires PhysioNet credentialing, completion of the required CITI training, and a signed data use agreement.
 
-The paper reports results on the original 7,735 test reports. Version 1.0.1 excludes 30 reports whose text also appeared in the training set, leaving 7,705 test reports.
-
 ## Citation
 
 If you use CPTCoder, please cite the paper:
