@@ -2,9 +2,17 @@
 
 Project page and code repository for **CPTCoder: A Reliable LLM System for Medical Procedure Code Prediction**, an ACL 2026 Demo paper.
 
-The project homepage is available through GitHub Pages once Pages is enabled for this repository.
+[Project homepage](https://benluwang.github.io/CPTCoder/)
 
 **Paper:** [ACL Anthology](https://aclanthology.org/2026.acl-demo.60/) · [Author copy](https://benluwang.github.io/papers/cptcoder/) · [BibTeX](https://benluwang.github.io/papers/cptcoder/citation.bib)
+
+## Dataset
+
+[MIMIC-IV-Ext-CPT v1.0.1 on PhysioNet](https://physionet.org/content/mimic-iv-ext-cpt/1.0.1/) is the release of the MIMIC-CPT benchmark described in the paper. [Dataset DOI](https://doi.org/10.13026/15h1-9682)
+
+Access requires PhysioNet credentialing, completion of the required CITI training, and a signed data use agreement.
+
+The paper reports results on the original 7,735 test reports. Version 1.0.1 excludes 30 reports whose text also appeared in the training set, leaving 7,705 test reports.
 
 ## Citation
 
